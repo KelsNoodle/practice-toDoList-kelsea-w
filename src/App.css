@@ -1,0 +1,12 @@
+header {
+  text-align: center;
+  align-items: center;
+}
+
+div {
+  justify-items: center;
+}
+
+ul {
+    list-style-position: inside;
+}
